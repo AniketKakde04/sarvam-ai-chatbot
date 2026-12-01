@@ -1,3 +1,18 @@
+# Environment variables and secrets
 .env
+.env.*
+!.env.example
+
+# Local databases and vector-store data
 chat.db
+*.sqlite
+*.sqlite3
+chroma_db/
+
+# Python bytecode and caches
 __pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
